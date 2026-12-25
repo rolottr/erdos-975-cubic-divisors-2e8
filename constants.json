@@ -1,0 +1,15 @@
+{
+  "constants": {
+    "BLOCKS_A_SHA256": "6067e51d3952623e918fcb6afafa0c11819c5ca5bfe660664cf2c1055e511e15",
+    "HASH_AB": "afc17ff4e188369f",
+    "MAX_N": "123205372",
+    "MAX_TAU": "12288",
+    "POCK_PROVED": "1436665",
+    "RATIO_XMAX": "1.551536",
+    "RESID_XMAX": "0.560962",
+    "SEMI_CNT": "26756741",
+    "T_XMAX": "5931158954",
+    "X_MAX": "200000000"
+  },
+  "script_sha256": "7ef51c5a5c84a523f20dad28eef7ac6d043fc36750b4aaabb07aa6d85a7173fd"
+}
